@@ -1,0 +1,26 @@
+{
+  "name": "devguides",
+  "version": "1.0.0",
+  "description": "Search published technical field guides, author and revise private Markdown drafts in DevGuides Studio, upload diagrams and animations, query Studio analytics and discussions, and publish reviewed revisions.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "devguides": {
+      "httpUrl": "https://www.devguides.com/api/mcp",
+      "oauth": {
+        "enabled": true,
+        "clientId": "devguides-gemini-cli",
+        "redirectUri": "http://localhost:41822/oauth/callback",
+        "scopes": [
+          "guides:read",
+          "drafts:read",
+          "drafts:write",
+          "media:upload",
+          "guides:publish",
+          "revisions:read",
+          "revisions:write",
+          "analytics:author"
+        ]
+      }
+    }
+  }
+}

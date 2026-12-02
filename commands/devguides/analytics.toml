@@ -1,0 +1,6 @@
+description = "Summarize your DevGuides Studio readership analytics, top guides, and reader discussions."
+prompt = """
+Query the connected author's DevGuides Studio metrics using `author_analytics`, `author_guide_metrics`, and `author_activity` (passing any optional filter/context from: {{args}}).
+
+Report 7-day and 14-day view velocity, signed-in and guest reading-depth completion rates, top-performing published guides by interactions, and any recent reader discussion comments or reactions.
+"""

@@ -1,0 +1,6 @@
+description = "Search published technical field guides on DevGuides and summarize canonical Markdown patterns."
+prompt = """
+Use the DevGuides MCP tools (`search_guides` and `read_guide`) to find published engineering field guides matching: {{args}}
+
+Summarize the key architectural pattern, include relevant runnable code examples from the guide's `bodyMarkdown`, and cite the guide title and canonical `https://www.devguides.com/...` URL.
+"""
