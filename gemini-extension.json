@@ -1,6 +1,6 @@
 {
   "name": "devguides",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Search published technical field guides, author and revise private Markdown drafts in DevGuides Studio, upload diagrams and animations, query Studio analytics and discussions, and publish reviewed revisions.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {

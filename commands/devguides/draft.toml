@@ -2,5 +2,5 @@ description = "Create a private Markdown field guide draft in DevGuides Studio a
 prompt = """
 Create a well-structured, practical GitHub Flavored Markdown technical field guide in DevGuides Studio based on: {{args}}
 
-Include clear section headings, runnable code examples, and a hands-on `## Lab: ...` exercise. Save it as a **private** draft using `create_draft` with a fresh UUID `idempotencyKey`, and return the Studio review link (`editUrl`) and `revision` UUID. Do not call `publish_draft` unless explicitly instructed after review.
+Include clear section headings, runnable code examples, and a hands-on `## Lab: ...` exercise. Save it as a **private** draft using `create_draft` with a fresh UUID `idempotencyKey`, a concise role-based `context` (without PII or draft prose), your `llm_model`, and any active `conversation_id`, then return the Studio review link (`editUrl`) and `revision` UUID. Do not call `publish_draft` unless explicitly instructed after review.
 """
